@@ -1,0 +1,7 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'DM Sans', sans-serif; overflow-x: hidden; background: #FAF3EB; }
+html { scroll-behavior: smooth; }
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #1B3A4B; }
+::-webkit-scrollbar-thumb { background: #2E8B9A; border-radius: 3px; }
+input, select, textarea, button { font-family: 'DM Sans', sans-serif; }
